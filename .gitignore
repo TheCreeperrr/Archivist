@@ -1,3 +1,45 @@
 # Godot 4+ specific ignores
 .godot/
 /android/
+# ---------------------------
+# Godot 4 Project
+# ---------------------------
+
+# Godot import cache (auto-generated)
+.import/
+
+# Godot temporary and log files
+*.tmp
+*.log
+
+# Godot Mono / C# related (if you use C#)
+*.mono/
+*.csproj
+*.sln
+*.userprefs
+
+# Export files
+export.cfg
+export_presets.cfg
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor folders
+.vscode/
+.idea/
+
+# Build or exported folders (optional)
+bin/
+build/
+
+# Backup files
+*~ 
+*.bak
+
+# Godot 4+ specific ignores
+godot-crashdmp-*
+godot-project-import-*
+imported/
+*.translation-import-*

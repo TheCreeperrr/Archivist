@@ -1,11 +1,17 @@
-[gd_scene load_steps=2 format=3 uid="uid://dworqmpy3r3hy"]
+[gd_scene load_steps=3 format=3 uid="uid://dworqmpy3r3hy"]
 
 [ext_resource type="PackedScene" uid="uid://br8mifg4g85fk" path="res://scenes/player.tscn" id="1_uwrxv"]
+[ext_resource type="PackedScene" uid="uid://ciu1rjtvsiqxf" path="res://scenes/world.tscn" id="2_yqjtg"]
 
 [node name="game" type="Node2D"]
+y_sort_enabled = true
 
 [node name="player" parent="." instance=ExtResource("1_uwrxv")]
-position = Vector2(-1, -7)
+z_index = 100
 
-[node name="Camera2D" type="Camera2D" parent="."]
+[node name="Camera2D" type="Camera2D" parent="player"]
+y_sort_enabled = true
+position = Vector2(1, 7)
 zoom = Vector2(4, 4)
+
+[node name="World" parent="." instance=ExtResource("2_yqjtg")]

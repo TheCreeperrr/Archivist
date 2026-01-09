@@ -24,7 +24,7 @@ func _on_plate_state_changed(active: bool):
 	tween = create_tween()
 
 	if active:
-		# Plate pressed → disable collision and move ONLY the visual
+		# Plate pressed: sprite moves downwards and collision shape disappears.
 		collision_shape.set_deferred("disabled", true)
 
 		var open_visual_pos = visual_closed_position + Vector2(0, 48)
@@ -36,7 +36,7 @@ func _on_plate_state_changed(active: bool):
 		).set_trans(Tween.TRANS_SINE)
 
 	else:
-		# Plate released → re-enable collision and reset visual
+		# Plate released: sprite moves back and collision shape reappears.
 		collision_shape.set_deferred("disabled", false)
 
 		tween.tween_property(

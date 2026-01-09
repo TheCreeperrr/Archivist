@@ -2,7 +2,7 @@ extends CharacterBody2D
 
 @export var speed: float = 300.0
 var push_force = 40.0
-# Reference to the AnimatedSprite2D node
+
 @onready var animated_sprite = $AnimatedSprite2D
 
 # Track last non-zero direction for idle animations
@@ -11,7 +11,7 @@ var last_direction: Vector2 = Vector2.DOWN
 func _physics_process(_delta: float) -> void:
 	var input_vector := Vector2.ZERO
 	
-	# Get input
+	# Get input: Works with both arrow keys and WASD keys.
 	if Input.is_action_pressed("ui_right") || Input.is_key_pressed(KEY_D):
 		input_vector.x += 1
 	if Input.is_action_pressed("ui_left") || Input.is_key_pressed(KEY_A):

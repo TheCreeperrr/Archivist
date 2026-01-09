@@ -6,7 +6,6 @@ signal state_changed(is_active)
 var occupants = 0 
 
 func _ready():
-	# Area2D signals work for CharacterBody2D and RigidBody2D alike
 	body_entered.connect(_on_body_entered)
 	body_exited.connect(_on_body_exited)
 	anim_sprite.play("unpressed")

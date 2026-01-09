@@ -293,11 +293,13 @@ animations = [{
 radius = 4.0
 
 [node name="player" type="CharacterBody2D"]
-y_sort_enabled = true
+z_as_relative = false
+collision_mask = 7
 script = ExtResource("1_g2els")
 speed = 120.0
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+y_sort_enabled = true
 position = Vector2(0, -7)
 sprite_frames = SubResource("SpriteFrames_tuyoq")
 animation = &"idle_side"

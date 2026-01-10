@@ -15,3 +15,4 @@ position = Vector2(1, 7)
 zoom = Vector2(4, 4)
 
 [node name="World" parent="." instance=ExtResource("2_yqjtg")]
+position = Vector2(327, 126)

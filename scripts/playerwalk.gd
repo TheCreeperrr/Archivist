@@ -1,5 +1,5 @@
 extends CharacterBody2D
-
+class_name player
 @export var speed: float = 300.0
 
 # Reference to the AnimatedSprite2D node

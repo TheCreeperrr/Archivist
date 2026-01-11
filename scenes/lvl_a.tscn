@@ -1,7 +1,6 @@
-[gd_scene load_steps=117 format=4 uid="uid://cgpao0p21w30"]
+[gd_scene load_steps=116 format=4 uid="uid://cgpao0p21w30"]
 
 [ext_resource type="Script" uid="uid://h4r467dmlui6" path="res://scripts/lvl_a.gd" id="1_e4q7o"]
-[ext_resource type="PackedScene" uid="uid://br8mifg4g85fk" path="res://scenes/player.tscn" id="1_qdwse"]
 [ext_resource type="Texture2D" uid="uid://bhx2sd00dg3xd" path="res://assets/pixel_cyberpunk_interior_free_1.0.1/pixel-cyberpunk-interior.png" id="1_v4djl"]
 [ext_resource type="Texture2D" uid="uid://dqxsxe3nanjup" path="res://assets/pixel_cyberpunk_interior_free_1.0.1/tileset x1.png" id="2_uwgiq"]
 [ext_resource type="Texture2D" uid="uid://2e3dt4yeplfm" path="res://assets/pixel_cyberpunk_interior_free_1.0.1/dungeon_sheet.png" id="3_eyqmv"]
@@ -1990,16 +1989,6 @@ libraries = {
 [node name="DOOR" parent="." instance=ExtResource("16_mc57y")]
 z_index = 6
 position = Vector2(1, -64)
-
-[node name="player" parent="." instance=ExtResource("1_qdwse")]
-z_index = 5
-position = Vector2(-109, -124)
-collision_layer = 2
-
-[node name="Camera2D" type="Camera2D" parent="player"]
-y_sort_enabled = true
-position = Vector2(1, 7)
-zoom = Vector2(4, 4)
 
 [node name="BARS" type="Node" parent="."]
 

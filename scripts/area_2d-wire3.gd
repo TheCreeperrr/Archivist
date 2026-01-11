@@ -2,7 +2,7 @@ extends Area2D
 
 func _on_body_entered(body: Node2D) -> void:
 	if body is player:
-		monitoring = false  # Disable immediately
+		set_deferred("monitoring", false)
 		
 		var copper_area = get_node("../../copper-2/Area2D")
 		

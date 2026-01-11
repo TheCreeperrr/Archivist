@@ -11,10 +11,9 @@ y_sort_enabled = true
 position = Vector2(801, 60)
 
 [node name="Camera2D" type="Camera2D" parent="player"]
-visible = false
 y_sort_enabled = true
 position = Vector2(1, 7)
-zoom = Vector2(4, 4)
+zoom = Vector2(3, 3)
 
 [node name="World" parent="." instance=ExtResource("2_yqjtg")]
 position = Vector2(431, 51)

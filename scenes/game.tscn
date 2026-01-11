@@ -1,18 +1,23 @@
-[gd_scene load_steps=3 format=3 uid="uid://dworqmpy3r3hy"]
+[gd_scene load_steps=4 format=3 uid="uid://dworqmpy3r3hy"]
 
 [ext_resource type="PackedScene" uid="uid://br8mifg4g85fk" path="res://scenes/player.tscn" id="1_uwrxv"]
+[ext_resource type="PackedScene" uid="uid://dtdmjnd2ae35j" path="res://scenes/puzzle_pressure_plate_1.tscn" id="2_lnu2h"]
 [ext_resource type="PackedScene" uid="uid://ciu1rjtvsiqxf" path="res://scenes/world.tscn" id="2_yqjtg"]
 
 [node name="game" type="Node2D"]
 y_sort_enabled = true
 
 [node name="player" parent="." instance=ExtResource("1_uwrxv")]
-z_index = 5
+position = Vector2(801, 60)
 
 [node name="Camera2D" type="Camera2D" parent="player"]
+visible = false
 y_sort_enabled = true
 position = Vector2(1, 7)
 zoom = Vector2(4, 4)
 
 [node name="World" parent="." instance=ExtResource("2_yqjtg")]
-position = Vector2(327, 126)
+position = Vector2(431, 51)
+
+[node name="puzzle-pressure-plate-1" parent="." instance=ExtResource("2_lnu2h")]
+position = Vector2(933, -99)

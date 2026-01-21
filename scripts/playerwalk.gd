@@ -33,6 +33,7 @@ func _physics_process(_delta: float) -> void:
 				c.get_collider().apply_central_impulse(-c.get_normal()*push_force)
 		# Handle walking animations
 		update_animation("walk", input_vector)
+		last_direction = input_vector
 	else:
 		# Handle idle animations
 		update_animation("idle", last_direction)

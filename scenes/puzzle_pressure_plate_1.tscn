@@ -76,6 +76,7 @@ y_sort_enabled = true
 z_index = -2
 position = Vector2(0, -56)
 collision_layer = 4
+collision_mask = 3
 script = ExtResource("1_5t88h")
 target_plate = NodePath("../pressure-plate")
 
@@ -116,6 +117,7 @@ z_as_relative = false
 y_sort_enabled = true
 position = Vector2(-48, 48)
 collision_layer = 2
+collision_mask = 5
 mass = 5.0
 physics_material_override = SubResource("PhysicsMaterial_5t88h")
 gravity_scale = 0.0

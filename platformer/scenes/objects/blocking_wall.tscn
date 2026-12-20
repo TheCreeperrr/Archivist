@@ -1,0 +1,36 @@
+[gd_scene load_steps=6 format=3 uid="uid://54fxv2lw71i"]
+
+[ext_resource type="Texture2D" uid="uid://dr7adawcsj0wr" path="res://assets/objects/Idle.png" id="1_2d7fl"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_2d7fl"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_embhf"]
+atlas = ExtResource("1_2d7fl")
+region = Rect2(0, 0, 22, 22)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_luxn4"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_embhf")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2d7fl"]
+size = Vector2(61, 50)
+
+[node name="Blocking Wall" type="StaticBody2D"]
+physics_material_override = SubResource("PhysicsMaterial_2d7fl")
+
+[node name="Sprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(26, 17.5)
+scale = Vector2(3.3636363, 2.590909)
+sprite_frames = SubResource("SpriteFrames_luxn4")
+frame_progress = 0.93514526
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(26.5, 21)
+shape = SubResource("RectangleShape2D_2d7fl")

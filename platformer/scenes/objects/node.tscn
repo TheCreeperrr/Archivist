@@ -1,0 +1,13 @@
+[gd_scene load_steps=2 format=3 uid="uid://05utlhi78qf0"]
+
+[ext_resource type="Script" uid="uid://cc4a6knorrtr7" path="res://scripts/objects/node.gd" id="1_sy5k4"]
+
+[node name="Node" type="Node"]
+script = ExtResource("1_sy5k4")
+
+[node name="Button" type="Button" parent="."]
+offset_left = 1804.0
+offset_top = 131.0
+offset_right = 1970.0
+offset_bottom = 213.0
+text = "CLICK ME"

@@ -1,0 +1,18 @@
+[gd_scene load_steps=2 format=3 uid="uid://cqllqugbdju8e"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6itue"]
+size = Vector2(1.7, 8.049999)
+
+[node name="BarGate" type="StaticBody2D"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(17, 119.5)
+scale = Vector2(20, 20)
+shape = SubResource("RectangleShape2D_6itue")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+offset_left = 7.0
+offset_top = 40.0
+offset_right = 26.0
+offset_bottom = 198.0
+color = Color(0.48178947, 0.48178947, 0.48178947, 1)

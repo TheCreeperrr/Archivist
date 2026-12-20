@@ -1,0 +1,51 @@
+[gd_scene load_steps=5 format=3 uid="uid://cytt7u2hm8ev8"]
+
+[ext_resource type="Script" uid="uid://cfjxr7rsg8vpx" path="res://scripts/ui/WinUI.gd" id="1_aladq"]
+[ext_resource type="Script" uid="uid://b7cgrh14orbqs" path="res://scripts/ui/panel.gd" id="2_rc3xn"]
+[ext_resource type="Script" uid="uid://qho1he47ilqi" path="res://scripts/ui/next_button.gd" id="2_vd2yp"]
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_aladq"]
+particle_flag_disable_z = true
+inherit_velocity_ratio = 200.0
+gravity = Vector3(0, 200, 0)
+
+[node name="CanvasLayer" type="CanvasLayer"]
+script = ExtResource("1_aladq")
+
+[node name="Panel" type="Control" parent="."]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("2_rc3xn")
+
+[node name="background" type="ColorRect" parent="Panel"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+color = Color(0, 0, 0, 0.015686275)
+
+[node name="Label" type="Label" parent="Panel"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+text = "YOU WIN!
+"
+
+[node name="WinSound" type="AudioStreamPlayer" parent="Panel"]
+process_mode = 3
+
+[node name="NextButton" type="Button" parent="Panel"]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0
+script = ExtResource("2_vd2yp")
+
+[node name="Confetti" type="GPUParticles2D" parent="Panel"]
+process_mode = 3
+rotation = 3.1415927
+scale = Vector2(0.4, 0.4)
+emitting = false
+lifetime = 2.0
+process_material = SubResource("ParticleProcessMaterial_aladq")

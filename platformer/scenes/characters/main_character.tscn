@@ -1,0 +1,16 @@
+[gd_scene load_steps=2 format=3 uid="uid://dayot6lthf50m"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ig48j"]
+size = Vector2(20, 28.666668)
+
+[node name="player" type="CharacterBody2D"]
+
+[node name="Sprite2D" type="AnimatedSprite2D" parent="."]
+z_index = 45
+texture_filter = 1
+position = Vector2(53.666668, 27)
+flip_h = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(55, 27.666668)
+shape = SubResource("RectangleShape2D_ig48j")

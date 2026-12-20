@@ -1,0 +1,35 @@
+[gd_scene load_steps=6 format=3 uid="uid://b8jj4w8towvt"]
+
+[ext_resource type="Script" uid="uid://mncrnsgswc2p" path="res://scripts/objects/pressure_plate.gd" id="1_uot4y"]
+[ext_resource type="Texture2D" uid="uid://d4johi5dsjt1f" path="res://assets/effects/Dust Particle.png" id="2_8bqyo"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_djmga"]
+atlas = ExtResource("2_8bqyo")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ec6ob"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_djmga")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_8bqyo"]
+radius = 22.090721
+
+[node name="PressurePlate" type="Area2D"]
+script = ExtResource("1_uot4y")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+position = Vector2(177.5, 64.5)
+scale = Vector2(5.4375, 5.0625)
+sprite_frames = SubResource("SpriteFrames_ec6ob")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(177, 65)
+shape = SubResource("CircleShape2D_8bqyo")
